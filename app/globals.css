@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --sol-purple: #9945FF;
+  --sol-green: #14F195;
+}
+
+body {
+  background-color: #0a0a0f;
+}
+
+.card {
+  @apply bg-sol-card border border-sol-border rounded-xl p-5;
+}
+
+.badge {
+  @apply inline-flex items-center px-2 py-0.5 rounded text-xs font-medium;
+}
+
+.badge-open        { @apply bg-sol-green/10 text-sol-green; }
+.badge-in_progress { @apply bg-yellow-500/10 text-yellow-400; }
+.badge-verifying   { @apply bg-blue-500/10 text-blue-400; }
+.badge-completed   { @apply bg-gray-500/10 text-gray-400; }
+.badge-cancelled   { @apply bg-red-500/10 text-red-400; }
